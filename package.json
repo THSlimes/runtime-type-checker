@@ -1,0 +1,23 @@
+{
+  "name": "runtime-type-checker",
+  "version": "0.0.0",
+  "description": "A runtime type checker for TypeScript applications",
+  "keywords": [
+    "type",
+    "checking",
+    "TypeScript",
+    "runtime",
+    "checking"
+  ],
+  "license": "ISC",
+  "author": "THSlimes",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "/dist"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
